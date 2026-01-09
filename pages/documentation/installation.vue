@@ -165,7 +165,8 @@
             </div>
             <div class="p-6">
               <p class="text-gray-700 dark:text-gray-300 mb-4">Create a virtualhost dedicated to piler, and enable rewriting rules. Example webserver configurations are available in the contrib/webserver/ directory.</p>
-
+              <p class="text-gray-700 dark:text-gray-300 mb-4">PHP: If using "open_basedir", allow the following directories:</p>
+              <code class="text-green-400 text-sm font-mono">php_value[open_basedir] = "/var/piler/www/:/tmp/:/etc/piler/:/var/piler/stat/:/proc/meminfo"</code>
 	      <p class="text-gray-700 dark:text-gray-300 mb-4">Log in as administrator using the following account:</p>
               <div class="bg-gray-900 dark:bg-gray-950 rounded-lg mt-4 mb-4 p-4">
                 <code class="text-green-400 text-sm font-mono">admin@local:pilerrocks</code>
